@@ -108,7 +108,7 @@ A full-stack salon application combining service discovery, appointment workflow
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmanShetty6&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B9CFB&icon_color=8B9CFB&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanShetty6&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B9CFB&text_color=C9D1D9" alt="Most used languages" />
 
-<img width="95%" src="https://streak-stats.demolab.com?user=AmanShetty6&hide_border=true&background=0D1117&ring=8B9CFB&fire=F59E0B&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+
 
 </div>
 
