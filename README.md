@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D1A,45:172554,100:4338CA&text=AMAN%20SHETTY&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MCA%20Student&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Aman Shetty — Full-Stack Developer" />
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=9AA9FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+MCA+Student;Building+web+applications+that+solve+real+problems;Exploring+AI%2C+APIs+%26+modern+web+technologies" alt="Animated introduction" />
+</p>
+
 ### Building useful applications with clean interfaces and thoughtful engineering.
 
 <p>
